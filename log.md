@@ -22,3 +22,8 @@
 ## [2026-11-27] ingest | 사용자 보충 설명 3 (ISA 총 한도 1억, 최대 적립 3~4억)
 - 원본: raw/articles/20261127-user-supplement-3.md
 - 갱신: wiki 2개 페이지, reports/finance-tax-slides.html
+
+## [2026-12-03] query | 매크로 관점 ETF 자산배분 오픈소스 조사
+- 원본: raw/data/20261203-oss-asset-allocation-search.tsv
+- 생성: wiki/strategies/macro-etf-asset-allocation-oss.md (112개)
+- 갱신: index.md

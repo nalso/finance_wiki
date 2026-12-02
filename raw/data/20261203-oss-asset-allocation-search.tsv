@@ -1,0 +1,113 @@
+category	repo	stars	license	last_activity	url	note
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	GavinHuang0/global-macro-regime-allocation	2		2026-12-02	https://github.com/GavinHuang0/global-macro-regime-allocation	미국 성장·물가 국면을 당시 발표치(vintage)로 베이지안 추정해 자산군 ETF 비중으로 변환, 주간 스냅샷
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	TTB10/bordeaux-multi-asset-lab	2	MIT	2026-08-25	https://github.com/TTB10/bordeaux-multi-asset-lab	UCITS ETF 49개, FRED 지표 6개, 매크로 국면 5개 기반 전술 배분. 대시보드·백서(프랑스어)
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	xdeng26-cloud/macroai-regime-engine	38		2026-06-24	https://github.com/xdeng26-cloud/macroai-regime-engine	FRED + K-means 국면 분류 + Random Forest로 SPY/QQQ/TLT 20일 신호, Streamlit
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	oj0nathan/Macro_Regime_Switching_Model	1		2025-12-16	https://github.com/oj0nathan/Macro_Regime_Switching_Model	성장·물가 HMM, SPY/TLT/HYG/DBC/GLD 국면별 백테스트
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	james-anders0n/Macroeconomic-Regime-Classification-and-Allocation-Model	1		2026-09-04	https://github.com/james-anders0n/Macroeconomic-Regime-Classification-and-Allocation-Model	성장·물가·금융여건 합성지표, 4국면 HMM(골디락스/리플레이션/스태그/디플레)
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	Venya04/Economic-Regime-Asset-Allocation-With-Fred	1		2025-10-24	https://github.com/Venya04/Economic-Regime-Asset-Allocation-With-Fred	FRED로 4국면(과열/회복/스태그/수축) 분류 후 비중 조정
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	Snow-Ouyang/Regime-Aware-All-Weather-Portfolio	3		2026-06-17	https://github.com/Snow-Ouyang/Regime-Aware-All-Weather-Portfolio	금리차 외곽 국면 + VIX·신용 스트레스 트리거 + 유가 오버레이
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	cookfishbro/regime-switching-allocation	1		2026-06-28	https://github.com/cookfishbro/regime-switching-allocation	미래참조를 배제한 HMM 전술배분, 실제 ETF 표본외 검증·논문 포함
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	YuvrajChauhan-Fin/macro-liquidity-regime-strategy	2		2026-03-01	https://github.com/YuvrajChauhan-Fin/macro-liquidity-regime-strategy	글로벌 유동성 국면에 따른 주식 노출 조절
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	bspreston10/Macro-Regime-and-Allocation-Strategy-HMM	2		2025-05-09	https://github.com/bspreston10/Macro-Regime-and-Allocation-Strategy-HMM	HMM 매크로 국면을 포트폴리오 구성에 반영
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	ParthaSarathiChakraborty/asset_allocation	2		2025-06-30	https://github.com/ParthaSarathiChakraborty/asset_allocation	물가·수익률곡선·PMI로 risk-on/off 예측, 주식/채권/현금 배분
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	JackDamato/macro-regime-allocation	3		2025-05-07	https://github.com/JackDamato/macro-regime-allocation	인플레이션 국면(HMM)별 S&P 섹터 배분
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	ZakariaGuemghor/macro-sector-rotation-investement-strategy	2		2025-10-31	https://github.com/ZakariaGuemghor/macro-sector-rotation-investement-strategy	매크로 국면별 섹터 수익률 실증
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	iamd26/Macro-economic-Regimes-and-Asset-Classes	4		2020-08-18	https://github.com/iamd26/Macro-economic-Regimes-and-Asset-Classes	1973~2013 성장·물가 환경별 주식·금·채권·원자재 성과(R)
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	pauljhp/CondMacroAssetAlloc	4	GPL-3.0	2023-08-10	https://github.com/pauljhp/CondMacroAssetAlloc	매크로 상태 인코딩 + 조건부 배분(HKU 석사 프로젝트)
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	akassh9/rl-asset-allocation	1	MIT	2025-06-04	https://github.com/akassh9/rl-asset-allocation	매크로·금융 국면 탐지 + 강화학습 배분
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	Rosinco/dalio-machine	2		2026-11-24	https://github.com/Rosinco/dalio-machine	Dalio 경제 기계 틀로 8개국 부채 사이클 지표 추적(배분 의사결정 보조)
+A. 매크로 국면(성장·물가·유동성) → ETF 배분	georgegkol/Macro-based-Asset-Allocation	3		2025-03-30	https://github.com/georgegkol/Macro-based-Asset-Allocation	섹터 ETF 클러스터링·예측 후 최소분산 구성
+B. LLM·에이전트 기반 매크로 배분	Bruce848647703/Atlas-MultiAsset-Advisor	165	Apache-2.0	2026-12-02	https://github.com/Bruce848647703/Atlas-MultiAsset-Advisor	DeepSeek 에이전트: 위험성향 진단, 멀티에셋 배분, 매크로·지정학 결합
+B. LLM·에이전트 기반 매크로 배분	chirindaopensource/agentic_architecture_for_institutional_asset_management	16	MIT	2026-04-18	https://github.com/chirindaopensource/agentic_architecture_for_institutional_asset_management	Ang 외(2026) "Self-Driving Portfolio" 구현: 18개 자산군, BL·CAPE·HRP
+B. LLM·에이전트 기반 매크로 배분	davidalmeida90/endowment-agent-investment	4	MIT	2026-09-24	https://github.com/davidalmeida90/endowment-agent-investment	AI 에이전트가 가상 대학기금의 전술배분 보고서를 작성한 사례
+B. LLM·에이전트 기반 매크로 배분	BruceQuYX/Agentic-Portfolio	1		2026-04-08	https://github.com/BruceQuYX/Agentic-Portfolio	美林时钟 4분면 + LLM 정책 해석 → 중국 ETF 배분·월간 보고서
+B. LLM·에이전트 기반 매크로 배분	CUFEL-X/10-Q-Macro	1		2026-02-21	https://github.com/CUFEL-X/10-Q-Macro	위와 같은 Q-Macro 계열의 거시·정책 LLM ETF 배분
+B. LLM·에이전트 기반 매크로 배분	kiraraty/global-hunter	2	MIT	2026-04-22	https://github.com/kiraraty/global-hunter	글로벌 매크로·ETF 로테이션 리서치 에이전트(bull/bear 토론)
+C. 올웨더·리스크 패리티·영구 포트폴리오	IdealAuror/all-weather-portfolio	25	AGPL-3.0	2026-09-01	https://github.com/IdealAuror/all-weather-portfolio	중국판 올웨더, A주·채권·상품 ETF 2005~2026 백테스트
+C. 올웨더·리스크 패리티·영구 포트폴리오	hxlog/balanced-portfolio	51	Apache-2.0	2026-12-02	https://github.com/hxlog/balanced-portfolio	리스크 패리티 올웨더 관리·백테스트 웹 시스템
+C. 올웨더·리스크 패리티·영구 포트폴리오	IanLKaplan/all_weather_portfolio	27	Apache-2.0	2022-09-08	https://github.com/IanLKaplan/all_weather_portfolio	보수적 올웨더 변형 연구 노트북
+C. 올웨더·리스크 패리티·영구 포트폴리오	quantskills/skill-dalio-all-weather	3	MIT	2026-11-05	https://github.com/quantskills/skill-dalio-all-weather	A주 5자산 올웨더, 성장·물가 사분면 판정, 분기 리밸런싱
+C. 올웨더·리스크 패리티·영구 포트폴리오	RichardLPS2048/all-weather-strategy	12	MIT	2026-08-16	https://github.com/RichardLPS2048/all-weather-strategy	리스크 패리티 + 모멘텀(JoinQuant)
+C. 올웨더·리스크 패리티·영구 포트폴리오	jfan1256/awf-ray-dalio	8	MIT	2024-09-09	https://github.com/jfan1256/awf-ray-dalio	Dalio 올웨더 모사 백테스트
+C. 올웨더·리스크 패리티·영구 포트폴리오	ericxuzhesheng/Relaxed-Risk-Parity-Research	4	MIT	2026-11-30	https://github.com/ericxuzhesheng/Relaxed-Risk-Parity-Research	중국 상장 글로벌 ETF 30개 완화 리스크 패리티, 논문 포함
+C. 올웨더·리스크 패리티·영구 포트폴리오	convexfi/riskparity.py	327	MIT	2026-08-31	https://github.com/convexfi/riskparity.py	리스크 패리티 계산 라이브러리
+C. 올웨더·리스크 패리티·영구 포트폴리오	dppalomar/riskParityPortfolio	122	GPL-3.0	2022-11-15	https://github.com/dppalomar/riskParityPortfolio	리스크 패리티 R 패키지
+C. 올웨더·리스크 패리티·영구 포트폴리오	jcrichard/pyrb	133	MIT	2023-07-06	https://github.com/jcrichard/pyrb	제약 조건부 리스크 버지팅
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/pvbt	2	Apache-2.0	2026-07-15	https://github.com/penny-vault/pvbt	백테스트 엔진(Go). 아래 전략 저장소들의 기반
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/global-tactical-asset-allocation	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/global-tactical-asset-allocation	GTAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/vigilant-asset-allocation	1	Apache-2.0	2026-07-15	https://github.com/penny-vault/vigilant-asset-allocation	VAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/defensive-asset-allocation	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/defensive-asset-allocation	DAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/bold-asset-allocation	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/bold-asset-allocation	BAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/hybrid-asset-allocation	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/hybrid-asset-allocation	HAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/protective-asset-allocation	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/protective-asset-allocation	PAA
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/global-equities-momentum	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/global-equities-momentum	GEM
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/accelerating-dual-momentum	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/accelerating-dual-momentum	가속 듀얼 모멘텀
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/permanent-portfolio	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/permanent-portfolio	Harry Browne 영구 포트폴리오
+D. 전술 자산배분(TAA)·모멘텀 전략	penny-vault/growth-trend-timing	0	Apache-2.0	2026-07-15	https://github.com/penny-vault/growth-trend-timing	성장·추세 타이밍
+D. 전술 자산배분(TAA)·모멘텀 전략	oronimbus/tactical-asset-allocation	55	MIT	2024-12-23	https://github.com/oronimbus/tactical-asset-allocation	여러 TAA·SAA 방식 비교 백테스트(pyTAA)
+D. 전술 자산배분(TAA)·모멘텀 전략	aidaman01/trend-allocation-research-bot	11	NOASSERTION	2026-10-08	https://github.com/aidaman01/trend-allocation-research-bot	Faber 추세추종 7개 ETF, 비용 반영, Alpaca 모의매매
+D. 전술 자산배분(TAA)·모멘텀 전략	mmoraschini/faber-taa	7	GPL-3.0	2023-02-11	https://github.com/mmoraschini/faber-taa	Faber TAA Streamlit 앱
+D. 전술 자산배분(TAA)·모멘텀 전략	xiqicpt/mebfaber_gtaa_model_backtest	1	MIT	2024-07-24	https://github.com/xiqicpt/mebfaber_gtaa_model_backtest	Faber GTAA 재현·민감도 분석
+D. 전술 자산배분(TAA)·모멘텀 전략	skinnylegend17/vigilant-asset-allocation	5	MIT	2023-03-12	https://github.com/skinnylegend17/vigilant-asset-allocation	Keller VAA 구현
+D. 전술 자산배분(TAA)·모멘텀 전략	Kim-Nam-Il/Vigilant-Asset-Allocation	9		2022-11-15	https://github.com/Kim-Nam-Il/Vigilant-Asset-Allocation	VAA ETF 선택 노트북
+D. 전술 자산배분(TAA)·모멘텀 전략	AleksLi1/Accelerating_Dual_Momentum	4		2025-02-18	https://github.com/AleksLi1/Accelerating_Dual_Momentum	가속 듀얼 모멘텀
+D. 전술 자산배분(TAA)·모멘텀 전략	kamilkaczmareksolutions/gem-zi-checkup	5		2026-10-29	https://github.com/kamilkaczmareksolutions/gem-zi-checkup	GEM ETF, 폴란드 실거래 비용·walk-forward
+D. 전술 자산배분(TAA)·모멘텀 전략	DonaldPG/PyTAAA	7		2026-11-15	https://github.com/DonaldPG/PyTAAA	TAA 추천 도구
+D. 전술 자산배분(TAA)·모멘텀 전략	Boulder-Investment-Technologies/lppls-ci_tactical_asset_allocation	84		2022-08-02	https://github.com/Boulder-Investment-Technologies/lppls-ci_tactical_asset_allocation	LPPLS 버블 지표를 TAA에 활용
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	bangbang8000-cell/quant-calendar	7	MIT	2026-12-02	https://github.com/bangbang8000-cell/quant-calendar	美林时钟 + 종목선정 + AI 평가(A주)
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	JustinGongjj/merrill-clock-research	0	MIT	2026-11-10	https://github.com/JustinGongjj/merrill-clock-research	美林时钟 사분면 → ETF 백테스트·팩터 회귀 monorepo
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	wecando-vip/macro-analysis	2	MIT	2026-09-04	https://github.com/wecando-vip/macro-analysis	매크로 모니터·美林时钟·자금흐름 정적 대시보드
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	yansongwel/etf-quant	21	MIT	2026-06-17	https://github.com/yansongwel/etf-quant	중국 ETF 멀티팩터·섹터 로테이션 플랫폼
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	henrywen98/asset-allocation	1	MIT	2026-08-13	https://github.com/henrywen98/asset-allocation	감내 손실폭 → ETF 조합(Claude Code skill)
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	wbbyfd/UniversalRotation	106	Apache-2.0	2025-07-02	https://github.com/wbbyfd/UniversalRotation	Excel 기반 ETF·채권 등 로테이션
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	rickyall/wolfquant	53		2018-03-24	https://github.com/rickyall/wolfquant	大类资产配置 겸용 프레임워크(2018 이후 정지)
+E. 중국권: 美林时钟·大类资产配置·ETF 로테이션	PanyuLi/Asset-Allocation	12		2021-06-03	https://github.com/PanyuLi/Asset-Allocation	大类资产配置 (설명 거의 없음)
+F. 한국	HongJunhyoung/Snowball	4	MIT	2026-10-07	https://github.com/HongJunhyoung/Snowball	자산배분 전략 백테스트 파이썬 패키지
+F. 한국	hyunyulhenry/quant_cookbook	68	CC0-1.0	2023-01-26	https://github.com/hyunyulhenry/quant_cookbook	R 퀀트 포트폴리오 책(자산배분 포함)
+F. 한국	FinanceData/FinanceDataReader	1582	MIT	2026-05-13	https://github.com/FinanceData/FinanceDataReader	국내외 시세·지표 수집
+F. 한국	daehyub71/etf-portfolio-manager	4		2025-06-29	https://github.com/daehyub71/etf-portfolio-manager	국내 ETF 자산배분 관리 시스템
+F. 한국	JiwookJung/asset_allocation_portpolio	2	Apache-2.0	2022-10-30	https://github.com/JiwookJung/asset_allocation_portpolio	미국 ETF 자산배분 관리 유틸
+F. 한국	hobinkwak/blacklitterman	5	MIT	2021-12-29	https://github.com/hobinkwak/blacklitterman	ETF Black-Litterman
+F. 한국	gudtjrdltka/Korean_All_Weather_Portfolio	1		2021-02-13	https://github.com/gudtjrdltka/Korean_All_Weather_Portfolio	한국판 올웨더(설명 거의 없음)
+F. 한국	ai4tenlab/allweatheros	1		2026-11-18	https://github.com/ai4tenlab/allweatheros	올웨더·절세계좌 자산배분 블로그형 저장소
+G. 최적화·백테스트 도구	skfolio/skfolio	2693	BSD-3-Clause	2026-12-02	https://github.com/skfolio/skfolio	scikit-learn 방식 포트폴리오 최적화
+G. 최적화·백테스트 도구	dcajasn/Riskfolio-Lib	4636	BSD-3-Clause	2026-11-04	https://github.com/dcajasn/Riskfolio-Lib	리스크 패리티·HRP·BL 등 최적화
+G. 최적화·백테스트 도구	PyPortfolio/PyPortfolioOpt	6196	MIT	2026-07-07	https://github.com/PyPortfolio/PyPortfolioOpt	효율적 투자선·BL·HRP
+G. 최적화·백테스트 도구	cvxgrp/cvxportfolio	1330	GPL-3.0	2026-04-27	https://github.com/cvxgrp/cvxportfolio	다기간 최적화·백테스트
+G. 최적화·백테스트 도구	ArturSepp/OptimalPortfolios	103	MIT	2026-11-25	https://github.com/ArturSepp/OptimalPortfolios	멀티에셋 구성·롤링 백테스트
+G. 최적화·백테스트 도구	fortitudo-tech/fortitudo.tech	316	GPL-3.0	2026-10-08	https://github.com/fortitudo-tech/fortitudo.tech	Entropy Pooling(매크로 view·스트레스) + CVaR
+G. 최적화·백테스트 도구	pmorissette/bt	3046	MIT	2026-12-02	https://github.com/pmorissette/bt	자산배분 전략 백테스트에 적합
+G. 최적화·백테스트 도구	pmorissette/ffn	2703	MIT	2026-12-02	https://github.com/pmorissette/ffn	성과 분석 함수
+G. 최적화·백테스트 도구	QuantConnect/Lean	22837	Apache-2.0	2026-12-02	https://github.com/QuantConnect/Lean	범용 알고리즘 트레이딩 엔진
+G. 최적화·백테스트 도구	fbertram/TuringTrader	540	AGPL-3.0	2026-05-19	https://github.com/fbertram/TuringTrader	백테스트 엔진(C#)
+G. 최적화·백테스트 도구	mhallsmoore/qstrader	3494	MIT	2024-06-30	https://github.com/mhallsmoore/qstrader	ETF 포트폴리오 백테스트 엔진
+G. 최적화·백테스트 도구	rubetron/AssetAllocation	33	GPL-3.0	2023-11-30	https://github.com/rubetron/AssetAllocation	R 자산배분 백테스트
+G. 최적화·백테스트 도구	braverock/PortfolioAnalytics	107		2026-10-24	https://github.com/braverock/PortfolioAnalytics	R 포트폴리오 최적화
+G. 최적화·백테스트 도구	dcelisgarza/PortfolioOptimisers.jl	32	EUPL-1.2	2026-12-02	https://github.com/dcelisgarza/PortfolioOptimisers.jl	Julia 최적화
+G. 최적화·백테스트 도구	lequant40/portfolio_allocation_js	186	MIT	2023-03-03	https://github.com/lequant40/portfolio_allocation_js	JavaScript 배분 라이브러리
+G. 최적화·백테스트 도구	letianzj/QuantResearch	3080	MIT	2023-08-26	https://github.com/letianzj/QuantResearch	전략 노트북 모음
+G. 최적화·백테스트 도구	ozanbayhan/portfolio-models	1	MIT	2026-12-01	https://github.com/ozanbayhan/portfolio-models	24개 최적화 모델, 웹·API·MCP 자체 호스팅
+G. 최적화·백테스트 도구	ranaroussi/quantstats	7934	Apache-2.0	2026-11-02	https://github.com/ranaroussi/quantstats	성과·위험 리포트
+H. 보유 관리·리밸런싱	ghostfolio/ghostfolio	9815	AGPL-3.0	2026-12-02	https://github.com/ghostfolio/ghostfolio	자산관리 웹앱
+H. 보유 관리·리밸런싱	wealthfolio/wealthfolio	9870	AGPL-3.0	2026-12-02	https://github.com/wealthfolio/wealthfolio	로컬 우선 투자 트래커
+H. 보유 관리·리밸런싱	portfolio-performance/portfolio	4192	EPL-1.0	2026-12-01	https://github.com/portfolio-performance/portfolio	성과·자산분류 추적
+H. 보유 관리·리밸런싱	sarvjeets/lakshmi	150	MIT	2026-11-21	https://github.com/sarvjeets/lakshmi	Bogleheads식 자산배분·리밸런싱 CLI
+H. 보유 관리·리밸런싱	dashed/rebalance-app	61	GPL-3.0	2023-08-29	https://github.com/dashed/rebalance-app	lazy portfolio 리밸런싱 계산기
+I. 데이터·목록	mortada/fredapi	1681	Apache-2.0	2026-01-28	https://github.com/mortada/fredapi	FRED/ALFRED(발표 시점 데이터) API
+I. 데이터·목록	akfamily/akshare	23564	MIT	2026-12-01	https://github.com/akfamily/akshare	중국·글로벌 금융 데이터
+I. 데이터·목록	JerBouma/FinanceDatabase	9694	MIT	2026-11-29	https://github.com/JerBouma/FinanceDatabase	ETF 포함 심볼 데이터베이스
+I. 데이터·목록	JerBouma/FinanceToolkit	5583	MIT	2026-12-02	https://github.com/JerBouma/FinanceToolkit	재무·매크로 지표 계산
+I. 데이터·목록	wilsonfreitas/awesome-quant	31047		2026-12-02	https://github.com/wilsonfreitas/awesome-quant	퀀트 라이브러리 목록
+I. 데이터·목록	paperswithbacktest/awesome-systematic-trading	16064		2026-11-21	https://github.com/paperswithbacktest/awesome-systematic-trading	전략·라이브러리 목록
+I. 데이터·목록	thuquant/awesome-quant	5756	MIT	2026-12-02	https://github.com/thuquant/awesome-quant	중국어 퀀트 자료 목록
+J. GitLab	doctorj/quantitative-investing	2		2024-12-28	https://gitlab.com/doctorj/quantitative-investing	레버리지 ETF·몬테카를로·동적 배분 노트북
+J. GitLab	nikolasTsakiris/StockSight	1	apache-2.0	2021-05-28	https://gitlab.com/nikolasTsakiris/StockSight	주식 분석·자산배분 ML 도구
+J. GitLab	aaylward/acdumo	0		2025-01-24	https://gitlab.com/aaylward/acdumo	가속 듀얼 모멘텀 신호 앱
+J. GitLab	King_tut/sample-strategy	0	mit	2019-05-25	https://gitlab.com/King_tut/sample-strategy	ETF 9개 모멘텀 전략, Alpaca 연동
+J. GitLab	zach-myers/optimal-portfolio-rebalancing	0	mit	2026-09-15T00:07:41.239Z	https://gitlab.com/zach-myers/optimal-portfolio-rebalancing	최적제어 기반 리밸런싱(수업 프로젝트)
+J. GitLab	sleire/lgportf	0		2021-08-15T19:55:29.838Z	https://gitlab.com/sleire/lgportf	국소 가우시안 상관 기반 배분(R)
+J. GitLab	alensiljak/asset-allocation-webui	0	gpl-3.0	2019-01-11T23:45:32.769Z	https://gitlab.com/alensiljak/asset-allocation-webui	자산배분 관리 웹 UI
+J. GitLab	tomas.sundvall/dike	0		2023-04-10T10:09:44.900Z	https://gitlab.com/tomas.sundvall/dike	목표 비중 맞추는 거래 계산
+J. GitLab	ShahramRad/etfs_portfolio_optimization	0		2025-11-23T21:01:55.666Z	https://gitlab.com/ShahramRad/etfs_portfolio_optimization	유전 알고리즘 ETF 비중 최적화
+J. GitLab	neuron7x-group/kuramoto-cross-asset-falsification	0		2026-07-22T18:51:59.949Z	https://gitlab.com/neuron7x-group/kuramoto-cross-asset-falsification	교차자산 위상동조 가설 반증 연구
+J. GitLab	vcpawate/moneytree	0		2026-08-03T10:42:53.995Z	https://gitlab.com/vcpawate/moneytree	가족 ETF 포트폴리오·세금(인도)
